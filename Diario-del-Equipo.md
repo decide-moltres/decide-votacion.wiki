@@ -1,7 +1,4 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
-
-# Nombre del proyecto, por ejemplo: Decide-moltres-votacion
-(usar el nombra del proyecto siguiendo el patrón indicado)
+# Nombre del proyecto: Decide-moltres-votacion
 * grupo 1
 * [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/144): 144
 * Curso escolar: 2019/2020
