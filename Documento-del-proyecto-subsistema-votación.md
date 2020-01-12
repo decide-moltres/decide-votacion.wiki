@@ -488,10 +488,11 @@ Si hacemos un cómputo general de todo el proyecto, algunas características sob
 3.	Relacionado con los **commit** y la dinámica que sugiere el proceso de integración, no hemos podido seguir la dinámica de hacer un commit a la rama principal una vez al día ya que no contábamos con la funcionalidad o el código necesario para ello. Sin embargo, los días que no hacíamos ningún commit, nos encargábamos de investigar cómo manejar correctamente las herramientas que nos enseñaban en las prácticas o investigar cómo realizar una nueva funcionalidad nueva para el proyecto. Evidentemente, si no conseguimos terminar correctamente la nueva funcionalidad no íbamos a hacer un commit de código que no estuviera terminado. Esto ha sido otra de las razones por las que no podíamos hacer commit diarios.
 4. **Versionado**: Vamos a utilizar tres variables, la “X”: representa cambios sustanciales en funcionalidad; la “Y”: representa cambios menores en funcionalidad y se irá incrementando cada vez que hagamos una build en master; y la variable “Z”, representa un cambio mínimo que no afecta a la funcionalidad, estas versiones no son necesarias implementarlas o integrarlas con los demás grupos.
 5.	Relacionado con **Heroku**: si estamos en la rama master, gracias nuevamente a Travis, lo hemos configurado para que se despliegue en Heroku automáticamente y podamos ver una versión real de cómo va nuestro proyecto corriendo en la web. 
-6.	**Organización con otros grupos**: Este proceso se explica correctamente en el apartado …
-7.	Hemos seguido la **metodología** de Github Flow para desarrollar nuestro proyecto, donde hemos creado diferentes ramas, como puede ser la rama featureAPI, la rama featurePresidentialElections, entre otras, para desarrollar y probar las nuevas funcionalidades y características que queríamos implementar. Para más información sobre este apartado, véase el apartado …
+6.	**Organización con otros grupos**: Este proceso se explica correctamente en el apartado descripción del sistema.
+7.	Hemos seguido la **metodología** de Github Flow para desarrollar nuestro proyecto, donde hemos creado diferentes ramas, como puede ser la rama featureAPI, la rama featurePresidentialElections, entre otras, para desarrollar y probar las nuevas funcionalidades y características que queríamos implementar. Para más información sobre este apartado, véase el apartado de gestión de código fuente.
 8.	Indicadores de calidad: En el proyecto usaremos las herramientas conocidas como Codacy, vinculadas con la herramienta Travis, para automatizar las pruebas y para hacer nuestro código más entendible.
 En concreto, Codacy es una herramienta que nos ayuda al control de la deuda Técnica y a mejorar la calidad y producción de nuestros equipos de desarrollo, revisando autimaticamente el estilo de nuestro código. Su lema es: revisa menos, haz el merge más rápido. 
+
 Para que Codacy dé el visto bueno al código del que haremos el commit, lo hemos configurado para tener estos indicadores de calidad de los builds que comentaremos a continuación, la mayoría de los indicadores que hemos elegido nos ayudan a escribir un código sin redundancias y más limpio y amigable para una persona externa al mismo, estos indicadores son: 
 -	wildcard-import (W0401)
 -	multiple-imports (C0410)
@@ -503,9 +504,9 @@ Para que Codacy dé el visto bueno al código del que haremos el commit, lo hemo
 -	unused-argument (W0613)
 -	self-assigning-variable(w0127)
 -	wrong-spelling-in-comment (C0401)
--	coverage superior a 
--	complejidad ciclomatica 
+
 Por ejemplo, el indicador multiple imports, nos avisaría si tenemos multiples imports en una misma línea; el indicador unreachable, se usa cuando hay algún código detrás de una declaración "return" o "raise", a la que nunca se accederá. Estos entre otros son algunas de las funciones de los indicadores que como hemos comentado nos ayudara a tener un mejor código.
+
 Debido a las limitaciones que hemos encontrado en el historial de codacy, el cual solo nos enseña commits de hasta un día de antigüedad, no podemos realizar el estudio exhaustivo que pensabamos haber hecho. No podremos ver exactamente en que commits hemos conseguido reducir las issues o aumentar el coverage pero al menos podemos realizar una comparativa de las estadísticas y las métricas del proyecto de decide original, y nuestro proyecto final subido a master.
 Comparativa de las estadísticas: 
 Cuando empezamos el proyecto teníamos una métrica de 61 issues(debido al código por defecto que tenemos de wadobo), y un certifica de clasificación B.
