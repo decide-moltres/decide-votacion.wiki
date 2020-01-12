@@ -17,20 +17,20 @@
 
 # Apartados del documento 
 
-## Resumen ejecutivo 
+## 1. Resumen ejecutivo 
 El objetivo de este proyecto es ampliar la funcionalidad de un proyecto educativo llamado decide, que consiste en una plataforma de voto electrónico. Este proyecto tiene el fin de poder acercar al alumno a trabajar con proyecto que se podrán encontrar en un futuro cercano cuando desempeñe su actividad laboral, así como tratar de enseñar al alumno los métodos básicos de gestión de incidencias y código fuente que se llevan a cabo durante un proyecto software. Para más información acerca del proyecto Decide consulte la siguiente página: https://github.com/decide-moltres/decide
 
-### Alcance del proyecto
+### 1.1 Alcance del proyecto
 
 Para llevar a cabo este aprendizaje en concreto se nos ha asignado uno de los submódulos que forma Decide.
 En concreto en este grupo hemos desarrollado en módulo de votación implementado, funcionalidad que se exigía en el pliego de la asignatura, así como funcionalidad extra que nos han pedido otros grupos que tenían otros submódulos de Decide, que deseaban hacer operaciones con el submódulo voting. Esta funcionalidad se caracteriza por implementar las elecciones de primarias, senado y presidenciales, así como ofrecer una API Rest de Voting y Political Parties para que el resto e los módulos puedan usar toda la información a través de la consulta de una url.
 
-### Tecnologías empleadas
+### 1.2 Tecnologías empleadas
 
 En proyecto se ha seguido desarrollándose en las tecnologías en los que fueron creados en un principio, por lo que para el desarrollo hemos continuado usando Python en su versión 3.6, en el framework Django, y como base de datos hemos usado Postgres. También hemos empleado otras tecnologías como Travis, Heroku, Codacy, que se explican en el apartado tattal
 
 
-## Indicadores del proyecto
+### 1.3 Indicadores del proyecto
 
 
 
@@ -52,7 +52,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
-### Integración con otros equipos
+### 1.4 Integración con otros equipos
 
 En este apartado citamos todos los equipos con los que hemos realizado la integración, cabe destacar que un principio intentamos realizar la integración continua con todos los módulos, pero por falta de comunicación, así como falta de la realización de nuestras peticiones, por su parte, no hemos podido integranos con el módulo de censo 
 
@@ -62,8 +62,8 @@ En este apartado citamos todos los equipos con los que hemos realizado la integr
 
 * Autenticación(https://github.com/decide-moltres/decide-Auth): Les hemos realizado unas series de peticiones, que nos han resuelto y nos las han commiteado directamente  a nuestro repositorio puesto que eran imprescindibles para seguir con el desarrollo de nuestro proyecto
 
-### Descripción del sistema
-## Sistema Decide
+## 2. Descripción del sistema
+### 2.1 Sistema Decide
 
 Decide es un sistema de voto electrónico educativo que implementa un sistema básico de votación electrónica con voto secreto y criptográficamente seguro punto a punto. Además, es un sistema modular y extensible basado en subsistemas (módulos).
 
@@ -75,7 +75,7 @@ Decide consta de 8 módulos independientes, los cuales no dependen de un lenguaj
 
 Como podemos observar en la ilustración, decide se divide en 8 módulos conectados entre ellos más un módulo base que se encarga de las funcionalidades comunes.
 
-## Descripción general de los módulos
+### 2.2 Descripción general de los módulos
 
 A continuación, explicaremos a grandes rasgos en que consiste cada uno de estos módulos.
 
@@ -113,11 +113,11 @@ Se encarga de almacenar los votos cifrados.
 
 Esta información sobre decide ha sido obtenida de la siguiente [wiki](https://github.com/EGC-Decide/locaste/wiki/Documentaci%C3%B3n-de-proyecto-subsistema-Autenticaci%C3%B3n#8-gesti%C3%B3n-del-c%C3%B3digo-fuente) 
 
-## Nuestro módulo, Votación
+### 2.3 Nuestro módulo, Votación
 
 Una vez hemos echo un recorrido general por lo que es decide podemos entrar en materia y empezar a hablar de los incrementos y nuevas funcionalidades introducidas en este módulo.
 
-### Cambios introducidos
+### 2.4 Cambios introducidos
 
 Primero vamos a comentar toda la nueva funcionalidad que se a introducido al módulo de votación y posteriormente analizaremos cada una de ellas:
 
@@ -135,7 +135,7 @@ _Nota_: cabe destacar que todos los cambios realizados están influenciados por 
 
 6. Se añadió un método automático para generar votaciones del tipo presidential con los partidos políticos deseados.
 
-### Descripción y usabilidad de cada cambio
+### 2.5 Descripción y usabilidad de cada cambio
 
 1. Para cumplir con el pliego decidimos crear una nueva entidad los partidos políticos (Political parties en el sistema), el acceso a los CRUD de esta entidad se encuentra en la parte de administrador `/admin` , concretamente dentro del apartado `voting`
 
@@ -233,7 +233,7 @@ Y este es el resultado:
 ![](https://i.ibb.co/dJfVTcC/Captura.png) 
 
 
-### Relación con el resto de subsistemas
+### 2.6 Relación con el resto de subsistemas
 
 Nuestra nueva funcionalidad solo influye a dos subsistemas de los que tenemos en nuestro proyecto. Estos son Cabina y autorización.
  
@@ -241,7 +241,7 @@ Nuestra nueva funcionalidad solo influye a dos subsistemas de los que tenemos en
 
 * La relación con cabina se basa en la API, ellos tiene un sistema de cabina aparte de decide, por lo tanto realizan llamadas a nuestro decide a través de la API. Ellos nos realizaron una serie de peticiones para aumentar dicha API y para adaptarla a nuestros cambios y nosotros las realizamos y subimos al repositorio común.
 
-### Visión global del proceso de desarrollo 
+## 3. Visión global del proceso de desarrollo 
 
 En el siguiente apartado se dará una visión de los procesos seguidos durante el transcurso del proyecto.
 
@@ -265,7 +265,7 @@ Comenzaremos primero creando una issue en nuestro tablero de Github de nuestro r
 Una vez el miembro tiene su tarea asignada, lo primero es estudiar si es una funcionalidad muy grande que va a requerir de la creación de una nueva rama en este caso la denominaremos featureXXX donde XXX es un nombre identificativo de la issue creada, (cabe resaltar que estas ramas se crean a partir de la rama develop, no de la rama master) o simplemente es un pequeño incremento funcional que se puede desarrollar en una de las ramas ya creadas. Una vez elegida ya la rama, el desarrollador realiza los cambios que requieran ese incremento funcional, mientras se realizan cambios pequeños que aporten en todo momento una versión correcta del proyecto el desarrollador podrá hacer commit según la guía de commits, utilizando las plantillas y asociándolas a la issue correspondiente, una vez que este finalice su tarea hará un push para reflejar sus cambios en el repositorio en remoto. Tras haber realizado el cambio la issue deberá ser traslada a la columna fixed, para posteriormente ser verificada por otro desarrollador y pasarla verified y cerrarla. En caso de que esa rama no requiera más cambios este desarrollador la fusionará con develop para llegar constatar sus cambios en la versión del proyecto de develop. Cuando encontremos en develop una versión estable del proyecto y todas a las ramas estén mergeadas y todo funcione correctamente se realizará un merge de la rama develop con la rama master. Para verificar este proceso de mergeo, se utilizan las herramientas de travis y codacy destacando que estas herramientas solo se utilizan en las ramas develop y master, una vez que hagamos un push a la rama de develop travis comenzará a hacer una build en la que instalará todas las dependencias del proyecto, correrá todos los test que aparecen en el proyecto así como realiza un coverage y se lo pasará a herramienta codacy para el posterior análisis del código.  Si este procedimiento ha realizado una build correcta... Finalmente, al mergear la rama develop con master se realizará el mismo procedimiento de Codacy y travis añadiéndole además el despliegue automatizado en heroku de la versión de master, además de esto cada push a la rama master se le asocia una reléase con el fin de tener un historial de versiones diferentes del módulo Voting siempre disponible. En el caso de que este no de una build verde se analizará el código en busca de los posibles errores, creando las issues que se considere necesarias para arreglar ese fallo hasta conseguir que este saque la build verde y poder seguir con el procedimiento normal. Una vez que tenemos la versión en la rama master y su etiqueta reléase asociada de manera estable, la mergeamos al repositorio común para poder tener integrados todos los módulos del proyecto Decide
 
 
-* Incremento funcional que requiere de otros incrementos funcionales de otro módulo en cuestión.
+**Incremento funcional que requiere de otros incrementos funcionales de otro módulo en cuestión.**
  	
 El procedimiento es exactamente al anterior excepto por pequeñas variaciones, entre ellas son el tablero donde se crea la issue en lugar de ser el nuestro personal es el tablero creado en el poyecto general de Decide, es entonces creamos la issues en el tablero en cuestión el equipo afectado decidirá si implentar la petición de cambio o no, en el caso de que decida implementar la petición este pasará esa issue a accepted, y seguirá con el procedimiento citado anteriormente.
 En el caso de que no la acepte el equipo que propuso esa issue tendrá dos opciones implementar el cambio por si mismo, es decir tocar en ambos módulos el mismo equipo desarrollo, siguiendo la estrategia que encontramos más arriba, o finalmente descartar ese cambiar y no realizar la funcionalidad prevista.
@@ -273,11 +273,11 @@ En el caso de que no la acepte el equipo que propuso esa issue tendrá dos opcio
 A este matiz, se suma de que para que los grupos dispongan de esa funcionalidad existen dos maneras la citada anteriormente en la que el grupo que ha realizado la funcionalidad extra crea en el repositorio común a la que llama igual que su módulo y sube ahí la versión del proyecto con el cambio y os del módulo que la necesiten simplemente la mergean en su rama o bien también cabe la posibilidad de que esta parte sea muy necesaria y se vean los grupo involucrados a realizar un commit directamente al repositorio individual de cada submódulo.
 
 
-* Incremento funcional que requiere de otros incrementos funcionales de otro módulo en cuestión, pero el grupo no está presente.
+**Incremento funcional que requiere de otros incrementos funcionales de otro módulo en cuestión, pero el grupo no está presente.**
 
 En este procedimiento de cambio cabe remarcar de a pesar de que influyan dos módulos diferentes, al no existir un equipo encargado de un submódulo, el cambio deberá ser realizado por el módulo que haya realizado esa petición de cambio. Siguiendo así los pasos estipulados en el primer punto de está sección
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+## 4. Entorno de desarrollo (800 palabras aproximadamente)
 Para la realización de nuestro proyecto, concretamente la creación de código, todos los miembros del equipo de desarrollo acordamos utilizar un entorno de desarrollo que fuera intuitivo, eficaz y fácil de usar. Así pues, decidimos usar Visual Studio Code.
 
 <p align="center">
@@ -313,8 +313,8 @@ Este entorno de desarrollo se emite en una serie de versiones y es obvio que la 
 
 Para instalarlo, hay que seguir un proceso similar al de Visual Studio Code, solamente que al iniciar el programa deberemos iniciar sesión con nuestra cuenta asociada al correo corporativo de la Universidad de Sevilla para comprobar que tenemos una licencia válida para hacer uso de la versión Pro. 
 
-### Gestión de incidencias
-## Gestión de incidencias internas
+## 5. Gestión de incidencias
+### 5.1 Gestión de incidencias internas
 
 Toda issue (a excepción de las épicas) debe estar etiquetada siguiendo el siguiente patrón:
 
@@ -395,11 +395,11 @@ Definimos también varios tipos de plantilla a la hora de crear issues:
 
 [Ejemplo de issue de feature](https://github.com/decide-moltres/decide-votacion/issues/19)
 
-## Gestión de incidencias externas
+### 6.1 Gestión de incidencias externas
  La gestión de incidencias externas se ha llevado a cabo de forma parecida aunque más simple que la mecánica de las issues internas. Dentro de la organización, donde estamos todos los miembros del proyecto, creamos un [tablero](https://github.com/orgs/decide-moltres/projects/3) en el apartado Projects, en dicho tablero publicaremos las peticiones entre módulos que hagamos. Cada issue por tanto se corresponderá con una petición entre módulos. Estas issues tendrán como etiquetas los módulos relacionados con esa incidencia como se puede ver en el [ejemplo]( https://github.com/decide-moltres/decide/issues/2). Estas incidencias también tienen su propio ciclo de vida, pues tal y como se ve en el tablero, éste está compuesto de las columnas Rejected, To Do, In Progress y Done, que representan el estado actual de las incidencias que contenga, queda por tanto en responsabilidad del módulo receptor de la issue ir moviéndola de columna en columna según el estado en la que la incidencia se encuentre. Las incidencias externas pueden conllevar la creación de incidencias internas, por ejemplo, [esta](https://github.com/decide-moltres/decide-votacion/issues/9) incidencia interna se creó debido a [esta]( https://github.com/decide-moltres/decide/issues/2) incidencia externa.
 
 
-### Gestión del código fuente
+## 7. Gestión del código fuente
 **Herramientas**: Las herramientas que hemos utilizado para la realización de nuestro proyecto son las siguientes:
 * Como IDE hemos utilizado _VS-code_ ya que es uno de los mejores IDE para pythom.
 * Para controlar nuestras métricas hemos utilizado _codacy_ puesto que medía todas las métricas que necesitábamos.
@@ -480,7 +480,7 @@ Los commits ha este repositorio se realizarán a las ramas de cada módulo, en e
 Adicionalmente a estos commits se pueden realizar commits a la rama develop para solucionar errores en la integración continua o para modificar archivos de configuración. En cuanto a los commits a la rama master siguen la misma política que nuestro repositorio.
 Finalmente el formato de cada commit será el que cada módulo vea conveniente, en nuestro caso seguimos exactamente la misma estructura y formato que nuestros commits internos 
 
-### Gestión de la construcción e integración continua
+## 8. Gestión de la construcción e integración continua
 Vamos a usar una aproximación al proceso de integración conocido como “continuous Integration”, adaptado a las necesidades de la asignatura y de los grupos que tenemos, porque consideramos que es la forma más óptima de seguir el proceso de integración
 ya que este método ataca los problemas desde la raíz y no los deja para el final cuando ya son 
 demasiado grandes y difíciles de depurar.
@@ -517,8 +517,8 @@ en base al proceso de integración que seguimos serían las siguientes:
     Cuando empezamos el proyecto teníamos una métrica de 51 issues(debido al código por defecto que tenemos de wadobo), un coverage del 85% y un certifica de clasificación A. Una vez finalizado el proyecto, hemos conseguido tener una métrica de …
 
 
-### Gestión de liberaciones, despliegue y entregas
-## Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+## 8. Gestión de liberaciones, despliegue y entregas
+### 8.1 Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 
 En cuanto al proceso definido para las liberaciones, estas siempre estarán enlazadas a una tag. Las tags hacen referencia a las distintas versiones del proyecto y están enlazadas con commits. Puede ver más información acerca de cómo administrar las liberaciones en **GitHub** [aquí](https://help.github.com/articles/creating-releases/). Si quiere obtener, de la misma forma, más información acerca del uso de las tags en **GitHub** puede consultar este [enlace](https://developer.github.com/v3/git/tags/).
 Se puede ver un ejemplo de liberación (release) [aquí](https://github.com/decide-moltres/decide-votacion/releases/tag/v1.1).
@@ -528,7 +528,7 @@ La licencia elegida para el proyecto Decide-Moltres-Votacion es una licencia de 
 desarrollado a partir de código que esté bajo ella debe seguir teniendo la misma licencia. Por lo tanto, no podemos 
 cambiarla ya que el proyecto parte de un fork de Decide que cuenta con una licencia de este tipo.
 
-## Proceso definido para el despliegue
+### 8.2 Proceso definido para el despliegue
 Para todo lo que conlleva el proceso de despliegue y la automatización de las pruebas correspondientes a nuestro proyecto hemos usado la herramienta Travis con el objetivo de probar y desplegar nuestro código. Para configurar dicha herramienta, primeramente, tenemos que sincronizar nuestro perfil de GitHub, que contiene todos los repositorios (públicos) y seleccionar aquel que contiene todo el código perteneciente a nuestro proyecto. Para realizar dicha comunicación debemos especificar un archivo .travis.yml en el directorio base de nuestro proyecto que contendrá los parámetros necesarios para que cada vez que realicemos un push a nuestro repositorio remoto, la herramienta Travis comience a desarrollar un nuevo build en el que se comienzan a correr los tests correspondientes al código perteneciente de dicho push.
 
 Dicho esto, y suponiendo que los tests se hayan ejecutado correctamente y, por tanto, hayamos obtenido una salida satisfactoria, se procederá a realizar los tests proporcionados por la herramienta de cobertura Codacy. De manera similar a como hacíamos en Travis, iniciamos sesión con GitHub para visualizar los repositorios disponibles a los cuales podemos aplicar la cobertura de código y seleccionamos el correspondiente a nuestro proyecto. Para automatizar este proceso con Travis, debemos obtener una API Key de Codacy, especificarla como variable de entorno en la herramienta Travis y añadir una serie de parámetros al archivo .travis.yml de manera que se automatice dicho proceso.
@@ -543,7 +543,7 @@ Para más información sobre los procesos, métodos y parámetros utilizados, pu
 [Gestión del despliegue: Heroku y Vagrant](https://1984.lsi.us.es/wiki-egc/index.php/Gesti%C3%B3n_del_despliegue:_Heroku_y_Vagrant) <br>
 [Gestión de incidencias y integración continua completa](https://1984.lsi.us.es/wiki-egc/index.php/Gesti%C3%B3n_de_incidencias_y_integraci%C3%B3n_continua_completa)
 
-## Proceso definido para las entregas
+### 8.3 Proceso definido para las entregas
 En el caso de las entregas, los miembros del equipo deberán haber conformado una versión libre de fallos del proyecto, totalmente funcional o en su defecto, que la funcionalidad que implemente dicha versión a entregar actúe de la forma esperada.
 
 Es de vital importancia seguir un proceso de verificación de manera que asegure que el producto cumple con los requisitos establecidos antes de ser entregado
@@ -551,7 +551,7 @@ Es de vital importancia seguir un proceso de verificación de manera que asegure
 Una vez que se ha revisado de forma exhaustiva que el proyecto se ejecuta y que funciona como debiera, será el Project Manager (junto con el resto del equipo) el que se encargue de verificar que la subida de todos los archivos correspondientes a nuestro trabajo se realiza de forma satisfactoria. Para la subida de archivos, utilizaremos la web de Opera proporcionada por la Universidad de Sevilla, como indicaremos debidamente en el siguiente apartado.
 
 
-## Política de nombrado e identificación de los entregables
+### 8.4 Política de nombrado e identificación de los entregables
 
 La codificación de los documentos del proyecto será la siguiente: 
 **Decide-Moltres-Votacion-EGC-MN-G05.zip**
@@ -561,10 +561,10 @@ La codificación de los documentos del proyecto será la siguiente:
 
 Este archivo comprimido contendrá el repositorio correspondiente a todo lo relacionado con el desarrollo de la funcionalidad perteneciente a nuestro módulo (en nuestro caso, votación) y se subirá siguiendo el método indicado anteriormente en el apartado _Proceso definido para las entregas_ a la Web de Opera http://opera.eii.us.es/
 
-### Ejercicio de propuesta de cambio
+## 9. Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
-### Conclusiones y trabajo futuro
+## 10. Conclusiones y trabajo futuro
 Este proyecto nos ha enseñado la importancia de realizar una integración continua desde el inicio, ya que, es muy difícil intentar integrarse con otros grupos, debido a los posibles conflictos que existan entre los distintos códigos. 
 
   También hemos aprendido a valorar la necesidad y la importancia de la comunicación entre nosotros mismo y con los demás grupos. Aunque cabe recalcar que, desde nuestro punto de vista, la comunicación y la involucración de algunos grupos en el proyecto no ha sido toda la que esperábamos ya que no todos han puesto de su parte para resolver problemas generales, como puede ser la realización de una plantilla común para los commit, o realizar la integración de funciones que les hemos pedido, pero no han llegado a darnos.
