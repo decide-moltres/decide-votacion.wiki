@@ -1,25 +1,25 @@
 Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
 
-# Nombre del proyecto, por ejemplo: Decide-Ganimedes-Visualización
+# Nombre del proyecto, por ejemplo: Decide-moltres-votacion
 (usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1 o 2 según sea mañana o tarde)
-* [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/XXXX): el número asignado al proyecto (el de la URL)
+* grupo 1
+* [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/144): 144
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Aguza Barragán, José Manuel](https://github.com/Aguza5)
+* [Castro Cachero, Álvaro Juan](https://github.com/alvcascac)
+* [García Limones, Raúl](https://github.com/raugarlim)
+* [Pérez Barrera, Juan Luis](https://github.com/)
+* [Ripoll Torrejón, Pablo](https://github.com/PabloRT98)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 2 + 
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 2 + 
+* Total de tiempo empleado en reuniones presenciales: 0
+* Total de tiempo empleado en reuniones virtuales: 5 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-01
