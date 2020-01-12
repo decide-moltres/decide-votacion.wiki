@@ -21,7 +21,7 @@
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## Reuniones de cara al M3
 ### ACTA 2019-01:
-*	Asistentes: Todos los miembros del grupo
+*	Asistentes: Raúl García Limones, José Manuel Aguza Barragán, Álvaro Juan Castro Cachero, Pablo Ripoll Torrejón, Juan Luis Pérez Barrera
 *	Fecha: 19/10/2019 -> reunión para decidir temas a tratar en el M1
 *	Acuerdos tomados:
 
@@ -36,7 +36,7 @@
     o	Acuerdo 2019-01-05: Decidimos que por nuestra parte queríamos integrarnos con todos los grupos para asi poder optar a la máxima         nota posible. Sin embargo no habíamos hablado con ningún grupo en concreto para realizar alguna petición de funcionalidad o de           integración.
    
 ### ACTA 2019-02:
-*	Asistentes: Todos los miembros del grupo
+*	Asistentes: Raúl García Limones, José Manuel Aguza Barragán, Álvaro Juan Castro Cachero, Pablo Ripoll Torrejón, Juan Luis Pérez Barrera
 *	Fecha: 12/12/2019 -> realizar el first commit
 *	Acuerdos tomados:
 
