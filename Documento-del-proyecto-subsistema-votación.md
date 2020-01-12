@@ -594,7 +594,7 @@ El cambio de votación que vamos a proponer es añadir un nuevo tipo de votació
 
 4º Seguido a esto el desarrollador se asignará a la tarea y podrá moverla a la parte de started cuando este decida ponerse a trabajar en la issue en cuestión
 
-5º El paso siguiente sería elegir la ramas, como en este caso las issues no tienen asociadas una épica, se acabrían finalmente en la rama de develop
+5º El paso siguiente sería elegir la ramas, como en este caso la issue no tienen asociadas una épica, se realizan los commits a develop
 
 6º Una sabemos ya en la rama la cual vamos a desarrollar, realizamos un git pull para asegurarnos que en todo momento disponemos de la ultima versión del proyecto
 
