@@ -15,14 +15,14 @@
 * [repositorio de código](https://github.com/decide-moltres/decide-votacion) 
 * [sistema desplegado, solo módulo votación](http://decidemoltres-votacion.herokuapp.com/)
 
-    o Admin username: admin
+    * Admin username: admin
 
-    o Admin contraseña: admin1234567890
+    * Admin contraseña: admin1234567890
 * [sistema desplegado decide-moltres](https://egc-decide-moltres.herokuapp.com/)
 
-    o Admin username: decide-moltres
+    * Admin username: decide-moltres
 
-    o Admin contraseña: egc-decide-moltres201920
+    * Admin contraseña: egc-decide-moltres201920
 
 # Apartados del documento 
 
