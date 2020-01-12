@@ -561,21 +561,20 @@ Para más información sobre los procesos, métodos y parámetros utilizados, pu
 ### 8.3 Proceso definido para las entregas
 En el caso de las entregas, los miembros del equipo deberán haber conformado una versión libre de fallos del proyecto, totalmente funcional o en su defecto, que la funcionalidad que implemente dicha versión a entregar actúe de la forma esperada.
 
-Es de vital importancia seguir un proceso de verificación de manera que asegure que el producto cumple con los requisitos establecidos antes de ser entregado
+Es de vital importancia seguir un proceso de verificación de manera que asegure que el producto cumple con los requisitos establecidos antes de ser entregado.
 
-Una vez que se ha revisado de forma exhaustiva que el proyecto se ejecuta y que funciona como debiera, será el Project Manager (junto con el resto del equipo) el que se encargue de verificar que la subida de todos los archivos correspondientes a nuestro trabajo se realiza de forma satisfactoria. Para la subida de archivos, utilizaremos la web de Opera proporcionada por la Universidad de Sevilla, como indicaremos debidamente en el siguiente apartado.
+Una vez que se ha revisado de forma exhaustiva que el proyecto se ejecuta y que funciona como debiera, será el Project Manager (junto con el resto del equipo) el que se encargue de verificar la completitud de todos los archivos correspondientes a nuestro trabajo (además del código, los documentos propios de la Wiki), que podrán visualizarse en nuestro repositorio remoto.
+
+Tras haber completado el proceso anterior, procederemos a cumplimentar el Formulario de Opera del Milestone que corresponda proporcionado por el profesorado de la asignatura.
 
 
 ### 8.4 Política de nombrado e identificación de los entregables
 
-La codificación de los documentos del proyecto será la siguiente: 
-**Decide-Moltres-Votacion-EGC-MN-G05.zip**
+En cuanto a la política de nombrado e identificación que hemos seguido para las versiones de los entregables, el patrón utilizado será del tipo X.Y.Z. Donde:
 
-   * **N** = Número de Milestone
-   * **G05** = Grupo de prácticas
-
-Este archivo comprimido contendrá el repositorio correspondiente a todo lo relacionado con el desarrollo de la funcionalidad perteneciente a nuestro módulo (en nuestro caso, votación) y se subirá siguiendo el método indicado anteriormente en el apartado _Proceso definido para las entregas_ a la Web de Opera http://opera.eii.us.es/
-
+* **X**: representa la versión principal del software, consistiendo en un conjunto de funcionalidades concretas que son recogidas y cubiertas en dicha versión.
+* **Y**: representa funcionalidad menor cubierta en la versión de software entregada.
+* **Z**: se modifica cuando hay revisiones de código ante fallos de la aplicación.
 ## 9. Ejercicio de propuesta de cambio
 
 El cambio de votación que vamos a proponer es añadir un nuevo tipo de votación al módulo de votación.
