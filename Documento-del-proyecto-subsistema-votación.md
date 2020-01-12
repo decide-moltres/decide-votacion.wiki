@@ -431,8 +431,8 @@ En nuestro caso usaremos una modificación de _GitFlow _. Esta modificación con
 
 FeatureX -> Habrá varias ramas de este tipo una por cada épica (si quiere información sobre nuestras épicas diríjase al apartado de gestión de incidencias), en ellas se realizarán la mayoría de commits y cada una de estas ramas serán utilizada para ir incrementado una funcionalidad en concreto que estará definidas en sus correspondientes epicas. Cuando esta funcionalidad este lista se pasará a la rama develop medienta un merge.
 
-Develop -> Rama a la cual se irán uniendo las ramas de feature cuando tengas un incremento de funcionalidad sustancial de la funcionalidad que están implementando en dicha rama (incluyendo test). Esta rama tiene como funcion integrar todas las features y solucionar los posibles errores que surjan al integrar. Cuando se tenga una versión que pase los test, no tenga bugs y cumpla la funcionalidad requerida para hacer una release, entonces se subirá a master y se hará la release. En las reuniones del equipo de trabajo se decidirá cuando es conveniente hacer una nueva release. 
-
+Develop -> Rama a la cual se irán uniendo las ramas de feature cuando tengas un incremento de funcionalidad sustancial de la funcionalidad que están implementando en dicha rama (incluyendo test). Esta rama tiene como funcion integrar todas las features y solucionar los posibles errores que surjan al integrar. Cuando se tenga una versión que pase los test, no tenga bugs y cumpla la funcionalidad requerida para hacer una release, entonces se subirá a master y se hará la release. En las reuniones del equipo de trabajo se decidirá cuando es conveniente hacer una nueva release.
+Excepcionalmente los commits de las issues que no tengan ninguna issue épica relacionada también serán en esta rama.
 
 **Política de commits**: En este apartado se comentará como y cuando se realizan los commits en nuestro proyecto. Diferenciamos dos tipos:
 
