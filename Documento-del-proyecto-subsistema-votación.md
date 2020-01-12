@@ -510,43 +510,28 @@ Debido a las limitaciones que hemos encontrado en el historial de codacy, el cua
 Comparativa de las estadísticas: 
 Cuando empezamos el proyecto teníamos una métrica de 61 issues(debido al código por defecto que tenemos de wadobo), y un certifica de clasificación B.
 61 issues:
-<p align="center">
-  <img src="https://ibb.co/SyW2bCF">
-</p>
+![](https://i.ibb.co/LRbMm7V/61-issues.png)
+
 
 Clasificacion “B” del repositorio:
-<p align="center">
-  <img src="https://ibb.co/pnDrzvV">
-</p>
+![](https://i.ibb.co/rvPf6G8/certificado-B.png)
 
 
 Actualmente, la versión final del proyecto cuenta con 57 issues, un coverage del 86%, el cual ya se considera óptimo, y una clasificación “A” del repositorio.
 57 issues: Hemos reducido en cuatro el numero de issues, lo cual supone que hemos al tener que usar y modificar el código proporcionado por wadobo, hemos usado unas buenas métricas que nos han ayudado a elaborar un mejor código.
-<p align="center">
-  <img src="https://ibb.co/Wxc2ysm">
-</p>
+![](https://i.ibb.co/SsK3nJF/3.png)
 
 Clasificacion A y un coverage del 86%: Hemos aumentado la clasificación general del repositorio y hemos obtenido un porcentaje bastante optimo en el coverage.
-<p align="center">
-  <img src="https://ibb.co/XJwhmBz">
-</p>
-<p align="center">
-  <img src="https://ibb.co/52p2M8V">
-</p>
+![](https://i.ibb.co/12SDHV9/2.png)
+![](https://i.ibb.co/XV0V2sT/1.png)
 
 En la siguiente imagen podemos ver el historial de nuestro repositorio con todos los commits que hemos ido realizando a lo largo del proyecto. Es una pena, como ya hemos comentado, que el historial este tan limitado pero no podemos hacer nada al respecto.
 Si observamos, podemos ver que no hemos ido añadiendo ningun issue extra durante nuestro historial. Solamente hemos tenido que añadir dos issues nuevas por una 
-<p align="center">
-  <img src="https://ibb.co/pRVC3Xy">
-</p>
-<p align="center">
-  <img src="https://ibb.co/gRtxLfx">
-</p>
+![](https://i.ibb.co/CMCxn02/Whats-App-Image-2020-01-12-at-21-45-52.jpg)
+![](https://i.ibb.co/VqMsczs/Whats-App-Image-2020-01-12-at-21-43-34-1.jpg)
 
 Por último, en esta imagen mostramos las estadísticas del ultimo commit que hemos realizado. Esta imagen refleja que tenemos +58 duplications, lo cual es un factor negativo, al crear mas funcionalidades, en algún momento hemos debido de duplicar ciertas líneas; -4 complexity, esto es bueno, pues hemos reducido la complejidad de nuestro codigo y finalmente hemos conseguido +7 de coverage, lo cual significa que ha aumentado la cobertura que tenemos con nuestros test.
-<p align="center">
-  <img src="https://ibb.co/M9WKqYC">
-</p>
+![](https://i.ibb.co/TrpJzVg/Whats-App-Image-2020-01-12-at-21-43-34.jpg)
 
 ## 8. Gestión de liberaciones, despliegue y entregas
 ### 8.1 Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
