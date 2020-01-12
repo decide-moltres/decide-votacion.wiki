@@ -278,21 +278,126 @@ A este matiz, se suma de que para que los grupos dispongan de esa funcionalidad 
 En este procedimiento de cambio cabe remarcar de a pesar de que influyan dos módulos diferentes, al no existir un equipo encargado de un submódulo, el cambio deberá ser realizado por el módulo que haya realizado esa petición de cambio. Siguiendo así los pasos estipulados en el primer punto de está sección
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+Para la realización de nuestro proyecto, concretamente la creación de código, todos los miembros del equipo de desarrollo acordamos utilizar un entorno de desarrollo que fuera intuitivo, eficaz y fácil de usar. Así pues, decidimos usar Visual Studio Code.
 
-### Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+<p align="center">
+  <img src="https://jonmircha.com/img/notas/vscode.png">
+</p>
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+Visual Studio Code es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código. También es personalizable, por lo que los usuarios pueden cambiar el tema del editor, los atajos de teclado y las preferencias. Es gratuito y de código abierto, aunque la descarga oficial está bajo software propietario requiriendo tus datos de uso del programa legalmente.
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+Para instalar Visual Studio Code y teniendo en cuenta que todos los miembros del equipo utilizan una máquina virtual en la cual está instalado Ubuntu 18.04 LTS, sería tan simple como dirigirse a la aplicación “Software de Ubuntu” y buscar nuestro gestor de código. Después, simplemente bastaría con realizar la descarga del mismo y esperar a que se instale debidamente.
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+Una vez se haya completado el proceso, abrimos el gestor y seguidamente (asumiendo que ya hemos realizado previamente la clonación del repositorio correspondiente a nuestro grupo y módulo) seleccionaremos la carpeta asociada a nuestro repositorio en local mediante la opción “Open Folder”. Podremos observar cómo aparecen todos los archivos de nuestro repositorio local en la paleta izquierda de la interfaz del programa. Seleccionando cualquiera de ellos podremos pasar a su visualización y/o edición.
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+Cabe destacar, de la misma manera, que Visual Studio Code dispone de una serie de plugins que, en función del lenguaje del archivo que estemos editando, nos ofrecerán facilidades en cuanto a la experiencia del usuario referida tanto a la visualización como a la edición del código.
+
+Otro aspecto que nos ha llamado bastante la atención de este gestor de código es la inclusión del control integrado de Git (como se ha mencionado más arriba) y de la Terminal, lo cual nos ha resultado bastante beneficioso a la hora de tener a disposición los cambios realizados en los numerosos archivos a través de las diferentes versiones, así cómo poder invocar a ciertos comandos sin la necesidad de abrir una Terminal nativa (de Ubuntu en nuestro caso),
+
+También sería idóneo destacar que uno de los miembros del grupo utilizó otro entorno de desarrollo (en algún momento puntual que se explicará a continuación), concretamente PyCharm.<br><br>
+
+<p align="center">
+  <img src="https://resources.jetbrains.com/storage/products/pycharm/img/meta/pycharm_logo_300x300.png">
+</p>
+<br><br>
+
+PyCharm es un entorno de desarrollo integrado (IDE) utilizado en la programación informática, específicamente para el lenguaje Python. Está desarrollado por la empresa checa JetBrains. Proporciona análisis de código, un depurador gráfico, un compilador de test unitarios, integración con sistemas de control de versiones (VCSes), y soporta desarrollo web con Django así como Data Science con Anaconda.
+
+PyCharm es multiplataforma, con versiones Windows, macOS y Linux. La Edición Comunitaria se publica bajo la Licencia de Apache, y también hay una Edición Profesional con características extra publicada bajo una licencia propietaria.
+
+Una de las principales ventajas de este entorno de desarrollo es la completitud del mismo. Tiene un amplio abanico de funcionalidad y opciones que supera con creces a Visual Studio, aunque sí bien podría ser un poco más difícil su utilización.
+
+El principal motivo por el que se usó dicho entorno fue para depurar variables que llegaban a una determinada vista (template hmtl), cosa que en Visual Studio sólo se podía hacer con clases escritas en Python.
+
+Este entorno de desarrollo se emite en una serie de versiones y es obvio que la versión de pago ofrece una serie de características que la versión normal no. El punto a favor, en nuestro caso, es que la empresa JetBrains ofrece una licencia para la versión Pro del programa para estudiantes. Así pues, con una simple verificación en la página (para comprobar que eres estudiante) ya estaremos en disposición de adquirir la versión con todas las ventajas desbloqueadas de forma totalmente gratuita.
+
+Para instalarlo, hay que seguir un proceso similar al de Visual Studio Code, solamente que al iniciar el programa deberemos iniciar sesión con nuestra cuenta asociada al correo corporativo de la Universidad de Sevilla para comprobar que tenemos una licencia válida para hacer uso de la versión Pro. 
+
+### Gestión de incidencias
+## Gestión de incidencias internas
+
+Toda issue (a excepción de las épicas) debe estar etiquetada siguiendo el siguiente patrón:
+
+**Ámbito Priodidad Estado Tipo** 
+
+* Priodidad: P_High, P_Medium, P_Low
+
+Indica la prioridad de la incidencia
+
+* Estado: S_New, S_Rejected, S_Accepted, S_Started, S_Fixed, S_Verified
+
+Indica el estado concreto en el que se encuentra la incidencia dentro de su ciclo de vida
+
+* Ámbito: Documentation, Configuration, Feature, Test, Deployment
+
+Indica el ámbito del proyecto en el cual está centrada la incidencia
+
+* Tipo: Bug, Enhancement, Refactoring
+
+Indica el tipo de issue
+
+***
+
+* Cualquier miembro del equipo de desarrollo puede crear una incidencia cuando quiera y sin condición previa alguna. Esta incidencia creada tendrá el estado New (además de las correspondientes etiquetas restantes), deberá asociarse a una milestone y si es posible, a una issue épica. Será otro miembro del equipo de desarrollo quien deba verificar que la issue tiene sentido llevarla a cabo, modificando su estado de New a Accepted, si la issue no tiene cabida temporal o contextualmente dentro del proyecto, podrá cambiar su estado a Rejected y finalmente cerrarla. Si se pasa a Accepted, cualquier miembro del equipo de desarrollo podrá asignársela y en el momento en el que comience a trabajar en ella deberá cambiar su estado de Accepted a Started. Cuando haya terminado de trabajar en esa issue, la misma persona que se encarga de desarrollarla cambiará su estado de Started a Fixed y será otro miembro del equipo de desarrollo quien deberá encargarse de revisar que el trabajo implementado relacionado con esa issue es válido para el proyecto. Cuando la persona encargada de la verificación de la issue, que debe ser alguien diferente al que la desarrolló, se haya cercionado de que lo implementado es correcto, podrá cambiar su estado de Fixed a Verified y finalmente cerrar la issue. 
+
+* Las incidencias deben tener el alcance suficiente para que puedan ser desarrolladas por un solo miembro del equipo de desarrollo, siendo posible de forma muy puntual la participación de más de un miembro del equipo en una misma issue.
+Cada incidencia también se asocia con un milestone según el momento para el que ésta tenga que estar finalizada. En nuestro caso, establecemos dos milestones, el primero se corresponde con el M2 mientras que el segundo con el M3.
+
+* Definimos también un tipo especial de issue: las épicas. Consideramos una issue épica a aquella que engloba un requisito global y que se puede dividir en varias issues atómicas. A diferencia de la otras issues, éstas solo tienen asociada la etiqueta ‘EPIC’, y tampoco comparte el ciclo de estados de las anteriores, simplemente se crean y cuando se finalice, se cierra. Para que una issue épica se considere finalizada todas la issues asociadas a ella deben haber sido cerradas. Por ejemplo, una issue épica podría consistir en desarrollar la API, puesto que este requisito sería demasiado amplio, podría dividirse en varias issues: desarrollar la API de la entidad X, desarrollar la API de la entidad Y, hacer test unitarios de la API de la entidad X, hacer test unitarios de la API de la entidad Y… Por cada issue épica se creará una rama en el repositorio de nuestro módulo puesto que a priori las issues épicas representan funcionalidades disjuntas entre ellas.
+
+* Tal y como se indica en la plantilla de commits, mediante la sentencia References: #idIssue, relacionaremos nuestros commits con su issue correspondiente.
+
+* En nuestro repositorio del módulo también creamos un tablero en el apartado Projects de Github, en dicho tablero iremos colocando todas las issues y éstas se irán moviendo de columna en columna según su estado, otorgando así mayor visualización al ciclo de vida de las issues. El tablero, por consiguiente, está compuesto de las siguientes columnas: Rejected, New, Accepted, Started, Fixed, Verified y EPICS. Cada issue por tanto se colocará en su columna correspondiente según indique la etiqueta de su estado mientras que en la columna EPICS solo se colocarán las issues Épicas. El deber de mantener correlacionada las issues que hay en cada columna con su etiqueta estado que relegado a los miembros del equipo, pues técnicamente el cambio de la etiqueta estado y de columna en el tablero son independientes, pero contextualmente en nuestro caso deben llevarse a cabo a la vez.
+
+Definimos también varios tipos de plantilla a la hora de crear issues:
+
+* **EPIC issue** (para incidencias épicas)
+
+**Describe the points that this EPIC issue must fulfill:**
+
+**Provide a link to an external link if its necessary** 
+
+[Ejemplo de issue Épica](https://github.com/decide-moltres/decide-votacion/issues/15)
+
+* **Bug report** (para incidencias de tipo bug)
+
+**Whats steps will reproduce the problem?**
+
+**What is the expected output?**
+
+**What do you see instead?**
+
+**What version of the product are you using?**
+
+**Provide extra information**
+
+[Ejemplo de issue de bug](https://github.com/decide-moltres/decide-votacion/issues/14)
+
+* **Documentation** (para incidencias de documentos)
+
+**Which document this issue refers to?**
+
+**What this document is about of?**
+
+**Provide an external link with extra information if you have it**
+
+[Ejemplo de issue de documentacion](https://github.com/decide-moltres/decide-votacion/issues/30)
+
+* **Feature request** (para el resto de incidencias)
+
+**Describe the problem**
+
+**Describe the solution you'd like**
+
+**Do you have an external web with more information?**
+
+**With which Epic issue is this issue related to?**
+
+[Ejemplo de issue de feature](https://github.com/decide-moltres/decide-votacion/issues/19)
+
+## Gestión de incidencias externas
+ La gestión de incidencias externas se ha llevado a cabo de forma parecida aunque más simple que la mecánica de las issues internas. Dentro de la organización, donde estamos todos los miembros del proyecto, creamos un [tablero](https://github.com/orgs/decide-moltres/projects/3) en el apartado Projects, en dicho tablero publicaremos las peticiones entre módulos que hagamos. Cada issue por tanto se corresponderá con una petición entre módulos. Estas issues tendrán como etiquetas los módulos relacionados con esa incidencia como se puede ver en el [ejemplo]( https://github.com/decide-moltres/decide/issues/2). Estas incidencias también tienen su propio ciclo de vida, pues tal y como se ve en el tablero, éste está compuesto de las columnas Rejected, To Do, In Progress y Done, que representan el estado actual de las incidencias que contenga, queda por tanto en responsabilidad del módulo receptor de la issue ir moviéndola de columna en columna según el estado en la que la incidencia se encuentre. Las incidencias externas pueden conllevar la creación de incidencias internas, por ejemplo, [esta](https://github.com/decide-moltres/decide-votacion/issues/9) incidencia interna se creó debido a [esta]( https://github.com/decide-moltres/decide/issues/2) incidencia externa.
+
 
 ### Gestión del código fuente
 **Herramientas**: Las herramientas que hemos utilizado para la realización de nuestro proyecto son las siguientes:
