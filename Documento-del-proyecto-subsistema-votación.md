@@ -43,7 +43,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Castro Cachero, Álvaro Juan](https://github.com/alvcascac) | -- | 7 | YY | 4 | 9 | Tipo de votación other, que incluyes repuestas yes/no auto generadas
 **TOTAL** | --  | 90 | tYY | 20 | 49 | Implementación de las votaciones estipuladas en el pliego, añadiendo también una API para accerder a las votaciones 
 
-  _**Anotación** en este apartado no hemos incluido las horas que cada miembro ha invertido en el proyecto puesto que consideramos que todos los miembros del equipo hemos invertido la misma cantidad de tiempo en cada una de las tareas que teniamos asignadas_
+  _**Anotación** No se ha hecho un conteo de horas por cada miembro, pero por decisión unánime acordamos que todos hemos hecho en conclusión un trabajo equitativo en el proyecto por lo que aceptamos tener todos la misma calficiación._
   
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
