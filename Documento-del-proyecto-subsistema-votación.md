@@ -519,11 +519,11 @@ Por ejemplo, el indicador multiple imports, nos avisaría si tenemos multiples i
 Debido a las limitaciones que hemos encontrado en el historial de codacy, el cual solo nos enseña commits de hasta un día de antigüedad, no podemos realizar el estudio exhaustivo que pensabamos haber hecho. No podremos ver exactamente en que commits hemos conseguido reducir las issues o aumentar el coverage pero al menos podemos realizar una comparativa de las estadísticas y las métricas del proyecto de decide original, y nuestro proyecto final subido a master.
 
 Cuando empezamos el proyecto teníamos una métrica de 61 issues(debido al código por defecto que tenemos de wadobo), y un certifica de clasificación B.
-![](https://i.ibb.co/LRbMm7V/61-issues.png)
+![](https://i.ibb.co/jWq3DKT/61-issues-bueno.png)
 
 
 Clasificacion “B” del repositorio:
-![](https://i.ibb.co/rvPf6G8/certificado-B.png)
+![](https://i.ibb.co/jkswcBK/certificado-B-bueno.png)
 
 
 Actualmente, la versión final del proyecto cuenta con 57 issues, un coverage del 86%, el cual ya se considera óptimo, y una clasificación “A” del repositorio.
