@@ -481,41 +481,72 @@ Adicionalmente a estos commits se pueden realizar commits a la rama develop para
 Finalmente el formato de cada commit será el que cada módulo vea conveniente, en nuestro caso seguimos exactamente la misma estructura y formato que nuestros commits internos 
 
 ## 7. Gestión de la construcción e integración continua
-Vamos a usar una aproximación al proceso de integración conocido como “continuous Integration”, adaptado a las necesidades de la asignatura y de los grupos que tenemos, porque consideramos que es la forma más óptima de seguir el proceso de integración
-ya que este método ataca los problemas desde la raíz y no los deja para el final cuando ya son 
-demasiado grandes y difíciles de depurar.
-Si hacemos un cómputo general de todo el proyecto, algunas características sobre las que hacer referencia 
-en base al proceso de integración que seguimos serían las siguientes: 
+Vamos a usar una aproximación al proceso de integración conocido como “continuous Integration”, adaptado a las necesidades de la asignatura y de los grupos que tenemos, porque consideramos que es la forma más óptima de seguir el proceso de integración ya que este método ataca los problemas desde la raíz y no los deja para el final cuando ya son demasiado grandes y difíciles de depurar.
+Si hacemos un cómputo general de todo el proyecto, algunas características sobre las que hacer referencia en base al proceso de integración que seguimos serían las siguientes: 
+1. 	Somos cinco **grupos** de trabajo en total, como hemos comentado ya en apartados anteriores, cada grupo se encarga de una de las siguientes zonas de trabajo: Autorizacion(Auth), Cabina(Booth), Censo, Visualizacion(Visualizer), Votación(Voting). Existe un repositorio general de trabajo llamado decide-moltres y aparte, por grupo existe un repositorio, en el que se realizara el código referente a su zona de trabajo comentada anteriormente. La organización de los mismos depende de la decisión del grupo a cargo. En resumen, nosotros realmente contamos con dos repositorios, el general donde haremos el pull request para subir el código, y un repositorio propio donde iremos actualizando el proyecto con las nuevas funcionalidades.
+2.	Tenemos los **build** automatizados gracias a la funcionalidad de la herramienta enseñada en las prácticas conocida como Travis. En nuestro grupo hemos decidido que solo ejecutaremos Travis cuando hagamos un commit a la rama master o a la rama develop de nuestro repositorio, ya que consideramos que las otras ramas que se crean a lo largo del proyecto son experimentales y que son para investigar cómo realizar nuevas funcionalidades para el proyecto, por lo que no es necesario que se corran las pruebas cada vez que se realice un commit en estas ramas. Sin embargo, si necesitamos hacerlo en la rama develop, ya que esta rama es la rama previa a la rama master y en ella si es conveniente que todo el código que hagamos commit este sin ningún tipo de error. Por supuesto, en la rama master también deben ejecutarse estos build para verificar que todo funciona correctamente. Estos builds pasaran una serie de test que tenemos preparados para verificar que no existe ningún error. 
+3.	Relacionado con los **commit** y la dinámica que sugiere el proceso de integración, no hemos podido seguir la dinámica de hacer un commit a la rama principal una vez al día ya que no contábamos con la funcionalidad o el código necesario para ello. Sin embargo, los días que no hacíamos ningún commit, nos encargábamos de investigar cómo manejar correctamente las herramientas que nos enseñaban en las prácticas o investigar cómo realizar una nueva funcionalidad nueva para el proyecto. Evidentemente, si no conseguimos terminar correctamente la nueva funcionalidad no íbamos a hacer un commit de código que no estuviera terminado. Esto ha sido otra de las razones por las que no podíamos hacer commit diarios.
+4. **Versionado**: Vamos a utilizar tres variables, la “X”: representa cambios sustanciales en funcionalidad; la “Y”: representa cambios menores en funcionalidad y se irá incrementando cada vez que hagamos una build en master; y la variable “Z”, representa un cambio mínimo que no afecta a la funcionalidad, estas versiones no son necesarias implementarlas o integrarlas con los demás grupos. añadir
+5.	Relacionado con **Heroku**: si estamos en la rama master, gracias nuevamente a Travis, lo hemos configurado para que se despliegue en Heroku automáticamente y podamos ver una versión real de cómo va nuestro proyecto corriendo en la web. 
+6.	**Organización con otros grupos**: Este proceso se explica correctamente en el apartado …
+7.	Hemos seguido la **metodología** de Github Flow para desarrollar nuestro proyecto, donde hemos creado diferentes ramas, como puede ser la rama featureAPI, la rama featurePresidentialElections, entre otras, para desarrollar y probar las nuevas funcionalidades y características que queríamos implementar. Para más información sobre este apartado, véase el apartado …
+8.	Indicadores de calidad: En el proyecto usaremos las herramientas conocidas como Codacy, vinculadas con la herramienta Travis, para automatizar las pruebas y para hacer nuestro código más entendible.
+En concreto, Codacy es una herramienta que nos ayuda al control de la deuda Técnica y a mejorar la calidad y producción de nuestros equipos de desarrollo, revisando autimaticamente el estilo de nuestro código. Su lema es: revisa menos, haz el merge más rápido. 
+Para que Codacy dé el visto bueno al código del que haremos el commit, lo hemos configurado para tener estos indicadores de calidad de los builds que comentaremos a continuación, la mayoría de los indicadores que hemos elegido nos ayudan a escribir un código sin redundancias y más limpio y amigable para una persona externa al mismo, estos indicadores son: 
+-	wildcard-import (W0401)
+-	multiple-imports (C0410)
+-	useless-return (R1711)
+-	unused-variable (W0612)
+-	unused-wildcard-import (W0614)
+-	unused-import (W0611)
+-	unreachable (W0101)
+-	unused-argument (W0613)
+-	self-assigning-variable(w0127)
+-	wrong-spelling-in-comment (C0401)
+-	coverage superior a 
+-	complejidad ciclomatica 
+Por ejemplo, el indicador multiple imports, nos avisaría si tenemos multiples imports en una misma línea; el indicador unreachable, se usa cuando hay algún código detrás de una declaración "return" o "raise", a la que nunca se accederá. Estos entre otros son algunas de las funciones de los indicadores que como hemos comentado nos ayudara a tener un mejor código.
+Debido a las limitaciones que hemos encontrado en el historial de codacy, el cual solo nos enseña commits de hasta un día de antigüedad, no podemos realizar el estudio exhaustivo que pensabamos haber hecho. No podremos ver exactamente en que commits hemos conseguido reducir las issues o aumentar el coverage pero al menos podemos realizar una comparativa de las estadísticas y las métricas del proyecto de decide original, y nuestro proyecto final subido a master.
+Comparativa de las estadísticas: 
+Cuando empezamos el proyecto teníamos una métrica de 61 issues(debido al código por defecto que tenemos de wadobo), y un certifica de clasificación B.
+61 issues:
+<p align="center">
+  <img src="https://ibb.co/SyW2bCF">
+</p>
 
-1.  Somos cinco grupos de trabajo en total, cada grupo se encarga de una de las siguientes zonas de trabajo: Autorizacion(Auth), Cabina(Booth), Censo, Visualizacion(Visualizer), Votación(Voting). Existe un repositorio general de trabajo llamado decide-moltres y aparte, por grupo existe un repositorio, en el que se realizara el código referente a su zona de trabajo comentada anteriormente. La organización de los mismos depende de la decisión del grupo a cargo. En resumen, nosotros realmente contamos con dos repositorios, el general donde haremos el pull request para subir el código, y un repositorio propio donde iremos actualizando el proyecto con las nuevas funcionalidades.
-2.	Tenemos los build automatizados gracias a la funcionalidad de la herramienta enseñada en las prácticas conocida como Travis. En nuestro grupo hemos decidido que solo ejecutaremos Travis cuando hagamos un commit a la rama master o a la rama develop de nuestro repositorio, ya que consideramos que las otras ramas que se crean a lo largo del proyecto son experimentales y que son para investigar cómo realizar nuevas funcionalidades para el proyecto, por lo que no es necesario que se corran las pruebas cada vez que se realice un commit en estas ramas. Sin embargo, si necesitamos hacerlo en la rama develop, ya que esta rama es la rama previa a la rama master y en ella si es conveniente que todo el código que hagamos commit este sin ningún tipo de error. Por supuesto, en la rama master también deben ejecutarse estos build para verificar que todo funciona correctamente. Estos builds pasaran una serie de test que tenemos preparados para verificar que no existe ningún error. 
-3.	Relacionado con los commit y la dinámica que sugiere el proceso de integración, no hemos podido seguir la dinámica de hacer un commit a la rama principal una vez al día ya que no contábamos con la funcionalidad o el código necesario para ello. Sin embargo, los días que no hacíamos ningún commit, nos encargábamos de investigar cómo manejar correctamente las herramientas que nos enseñaban en las prácticas o investigar como realizar una nueva funcionalidad nueva para el proyecto. Evidentemente, si no conseguimos terminar correctamente la nueva funcionalidad no íbamos a hacer un commit de código que no estuviera terminado. Esto ha sido otra de las razones por las que no podíamos hacer commit diarios.
-4.  Versionado: Vamos a utilizar solo dos variables, la “X”: representa cambios sustanciales en funcionalidad; la ”Y”: representa cambios menores en funcionalidad y se ira incrementando cada vez que hagamos una build en master.
-5.	Relacionado con Heroku: si estamos en la rama master, gracias nuevamente a Travis, lo hemos configurado para que se despliegue en Heroku automáticamente y podamos ver una versión real de cómo va nuestro proyecto corriendo en la web.
-6.	Organización con otros grupos: Nos hemos integrado con el grupo de **censo(Census)**, los cuales nos han proporcionado un método funcional donde se registren automáticamente en la base de datos a los usuarios que participen en una votación, para evitar que tengamos que pedir datos que ya hayan rellenado y evitar procesos repetidos a los usuarios.
-    Por otra parte, tambien nos hemos integrado con el grupo de **cabina(Booth)**, ya que este grupo nos pidió que les implementásemos una consulta en la API que les devolviera las votaciones en las q estuviera censada una persona, y también nos ha pedido que modificáramos nuestro serializer para conseguir una mayor funcionalidad en su parte de trabajo. Este cambio no nos ha modificado en nada a nuestra funcionalidad, era una modificación que simplemente ellos necesitaban para que no les llegaran una cadena de caracteres tan grande como le sucedía con el formato original. En lugar de eso, les cambiamos nuestro serializer para que pudieran recibir tipos de Integer en lugar de tipo Char. 
-    Además, nos hemos integrado también con el grupo de **autorización(Auth)**, ya que necesitábamos que nos añadieran un atributo en el tipo persona que fuera “partido político”, ya que a la hora de hacer la votación debíamos hacer algunas restricciones dependiendo del tipo de votación que iba a realizarce, donde por ejemplo en el tipo primarias, las personas que se presentan como una posible elección a la votación deben ser del mismo partido político.
+Clasificacion “B” del repositorio:
+<p align="center">
+  <img src="https://ibb.co/pnDrzvV">
+</p>
 
-7.	Hemos seguido la metodología de Github Flow para desarrollar nuestro proyecto, donde hemos creado diferentes ramas, como puede ser la rama featureAPI, la rama featurePresidentialElections, entre otras, para desarrollar y probar las nuevas funcionalidades y características que queríamos implementar. Hemos realizado los diferentes commit que necesitábamos, todos ellos siguiendo una plantilla que predefinimos al principio del proyecto y que hemos comentado en otros documentos. Lo único que no hemos seguido exactamente del github flow han sido los pull request. Estos solo lo haremos cuando queramos hacer hacer merge con nuestros commit a la rama general donde todos los grupos subiremos nuestra parte. Aquí si es necesario que todos los demás grupos nos den el visto y bueno y nos comenten que les parece el código que vamos a subir al repositorio general por si ellos encontraran algún tipo de conflicto. En nuestro repositorio personal de nuestro grupo, cuando hemos hecho los merge, no hemos realizado los pull request debido a que todos estamos en contacto y nos vamos contando los cambios que hemos realizado, por lo que realmente al estar previamente informados no hemos visto necesario hacer los pull request dentro de nuestro repositorio.
-8.	Indicadores de calidad: En el proyecto usaremos las herramientas conocidas como Codacy, vinculadas con la herramienta Travis, para automatizar las pruebas y para hacer nuestro código más entendible. 
-    En concreto, Codacy es una herramienta que nos ayuda al control de la deuda Técnica y a mejorar la calidad y producción de nuestros equipos de desarrollo, revisando autimaticamente el estilo de nuestro código. Su lema es: revisa menos, haz el merge más rápido. 
-    Para que Codacy de el visto bueno al código del que haremos el commit, lo hemos configurado para tener estos indicadores de calidad de los builds que comentaremos a continuación, la mayoría de los indicadores que hemos elegido nos ayudan a escribir un código sin redundancias y más limpio y amigable para una persona externa al mismo, estos indicadores son: 
-      -	wildcard-import (W0401)
-      -	multiple-imports (C0410)
-      -	useless-return (R1711)
-      -	unused-variable (W0612)
-      -	unused-wildcard-import (W0614)
-      -	unused-import (W0611)
-      -	unreachable (W0101)
-      -	unused-argument (W0613)
-      -	self-assigning-variable(w0127)
-      -	wrong-spelling-in-comment (C0401)
-      -	coverage superior a 
-      -	complejidad ciclomatica 
-    
-    Por ejemplo, el indicador multiple imports, nos avisaría si tenemos multiples imports en una misma línea; el indicador unreachable, se usa cuando hay algún código detrás de una declaración "return" o "raise", a la que nunca se accederá. Estos entre otros son algunas de las funciones de los indicadores que como hemos comentado nos ayudara a tener un mejor código.
-    Cuando empezamos el proyecto teníamos una métrica de 51 issues(debido al código por defecto que tenemos de wadobo), un coverage del 85% y un certifica de clasificación A. Una vez finalizado el proyecto, hemos conseguido tener una métrica de …
 
+Actualmente, la versión final del proyecto cuenta con 57 issues, un coverage del 86%, el cual ya se considera óptimo, y una clasificación “A” del repositorio.
+57 issues: Hemos reducido en cuatro el numero de issues, lo cual supone que hemos al tener que usar y modificar el código proporcionado por wadobo, hemos usado unas buenas métricas que nos han ayudado a elaborar un mejor código.
+<p align="center">
+  <img src="https://ibb.co/Wxc2ysm">
+</p>
+
+Clasificacion A y un coverage del 86%: Hemos aumentado la clasificación general del repositorio y hemos obtenido un porcentaje bastante optimo en el coverage.
+<p align="center">
+  <img src="https://ibb.co/XJwhmBz">
+</p>
+<p align="center">
+  <img src="https://ibb.co/52p2M8V">
+</p>
+
+En la siguiente imagen podemos ver el historial de nuestro repositorio con todos los commits que hemos ido realizando a lo largo del proyecto. Es una pena, como ya hemos comentado, que el historial este tan limitado pero no podemos hacer nada al respecto.
+Si observamos, podemos ver que no hemos ido añadiendo ningun issue extra durante nuestro historial. Solamente hemos tenido que añadir dos issues nuevas por una 
+<p align="center">
+  <img src="https://ibb.co/pRVC3Xy">
+</p>
+<p align="center">
+  <img src="https://ibb.co/gRtxLfx">
+</p>
+
+Por último, en esta imagen mostramos las estadísticas del ultimo commit que hemos realizado. Esta imagen refleja que tenemos +58 duplications, lo cual es un factor negativo, al crear mas funcionalidades, en algún momento hemos debido de duplicar ciertas líneas; -4 complexity, esto es bueno, pues hemos reducido la complejidad de nuestro codigo y finalmente hemos conseguido +7 de coverage, lo cual significa que ha aumentado la cobertura que tenemos con nuestros test.
+<p align="center">
+  <img src="https://ibb.co/M9WKqYC">
+</p>
 
 ## 8. Gestión de liberaciones, despliegue y entregas
 ### 8.1 Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
