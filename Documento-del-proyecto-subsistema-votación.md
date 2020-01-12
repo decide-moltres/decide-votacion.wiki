@@ -36,12 +36,12 @@ En proyecto se ha seguido desarrollándose en las tecnologías en los que fueron
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Pérez Barrera, Juan Luis](https://github.com/juanluisperez1) | -- | 10 | ZZ | 6 | 7 | Creación API Political Party 
-[Aguza Barragán, Jose Manuel](https://github.com/Aguza5) | -- | 27 | YY | 5 | 14 | Creación de las Primary Elections 
-[Ripoll Torejón, Pablo](https://github.com/PabloRT98) | -- | 24 | YY | ZZ | 10 | Creación de las Senate Elections 
-[García Limones, Raúl](https://github.com/raugarlim) | -- | 19 | YY | 5 | 9 | Creación de las Presidenciales Elections y métedo de API de voting 
-[Castro Cachero, Álvaro Juan](https://github.com/alvcascac) | -- | 7 | YY | 4 | 9 | Tipo de votación other, que incluyes repuestas yes/no auto generadas
-**TOTAL** | --  | 90 | tYY | 20 | 49 | Implementación de las votaciones estipuladas en el pliego, añadiendo también una API para accerder a las votaciones 
+[Pérez Barrera, Juan Luis](https://github.com/juanluisperez1) | -- | 13 | ZZ | 6 | 8 | Creación API Political Party 
+[Aguza Barragán, Jose Manuel](https://github.com/Aguza5) | -- | 29 | YY | 5 | 14 | Creación de las Primary Elections 
+[Ripoll Torejón, Pablo](https://github.com/PabloRT98) | -- | 27 | YY | 6 | 10 | Creación de las Senate Elections 
+[García Limones, Raúl](https://github.com/raugarlim) | -- | 20 | YY | 5 | 9 | Creación de las Presidenciales Elections y métedo de API de voting 
+[Castro Cachero, Álvaro Juan](https://github.com/alvcascac) | -- | 10 | YY | 4 | 9 | Tipo de votación other, que incluyes repuestas yes/no auto generadas
+**TOTAL** | --  | 99 | tYY | 26 | 50 | Implementación de las votaciones estipuladas en el pliego, añadiendo también una API para accerder a las votaciones 
 
   _**Anotación** No se ha hecho un conteo de horas por cada miembro, pero por decisión unánime acordamos que todos hemos hecho en conclusión un trabajo equitativo en el proyecto por lo que aceptamos tener todos la misma calficiación._
   
