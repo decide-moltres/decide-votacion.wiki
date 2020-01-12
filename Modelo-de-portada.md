@@ -14,5 +14,5 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/decide-moltres/decide-votacion) 
-* [sistema desplegado](https://loquesea.com.es) 
+* [sistema desplegado](http://decidemoltres-votacion.herokuapp.com/) 
 
