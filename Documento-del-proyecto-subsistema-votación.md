@@ -471,6 +471,9 @@ References: #123 -> influye a esa issue
 
 _nota_: se ha creado una plantilla para los commits que puede ser encontrada en la rama documentos de este repositorio, tiene el nombre de _.gitmessage_
 
+* Como excepción a esta estructura tenemos los commits que se generan después de un merge, estos commits seguiran la estructura por defecto que da github en la cual solo hay subjet que será como este: Merge branch 'X' into X
+
+
 * **Política externa** (referente a todos los módulos, repositorio general):
 
 Los commits ha este repositorio se realizarán a las ramas de cada módulo, en ellos los módulos subirán sus incrementos, estos commits pueden no ser atómicos ya que ya se detallan todos los commits atómicos en el repositorio de cada módulo.
