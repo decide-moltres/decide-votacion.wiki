@@ -395,11 +395,11 @@ Definimos también varios tipos de plantilla a la hora de crear issues:
 
 [Ejemplo de issue de feature](https://github.com/decide-moltres/decide-votacion/issues/19)
 
-### 6.1 Gestión de incidencias externas
+### 5.2 Gestión de incidencias externas
  La gestión de incidencias externas se ha llevado a cabo de forma parecida aunque más simple que la mecánica de las issues internas. Dentro de la organización, donde estamos todos los miembros del proyecto, creamos un [tablero](https://github.com/orgs/decide-moltres/projects/3) en el apartado Projects, en dicho tablero publicaremos las peticiones entre módulos que hagamos. Cada issue por tanto se corresponderá con una petición entre módulos. Estas issues tendrán como etiquetas los módulos relacionados con esa incidencia como se puede ver en el [ejemplo]( https://github.com/decide-moltres/decide/issues/2). Estas incidencias también tienen su propio ciclo de vida, pues tal y como se ve en el tablero, éste está compuesto de las columnas Rejected, To Do, In Progress y Done, que representan el estado actual de las incidencias que contenga, queda por tanto en responsabilidad del módulo receptor de la issue ir moviéndola de columna en columna según el estado en la que la incidencia se encuentre. Las incidencias externas pueden conllevar la creación de incidencias internas, por ejemplo, [esta](https://github.com/decide-moltres/decide-votacion/issues/9) incidencia interna se creó debido a [esta]( https://github.com/decide-moltres/decide/issues/2) incidencia externa.
 
 
-## 7. Gestión del código fuente
+## 6. Gestión del código fuente
 **Herramientas**: Las herramientas que hemos utilizado para la realización de nuestro proyecto son las siguientes:
 * Como IDE hemos utilizado _VS-code_ ya que es uno de los mejores IDE para pythom.
 * Para controlar nuestras métricas hemos utilizado _codacy_ puesto que medía todas las métricas que necesitábamos.
@@ -480,7 +480,7 @@ Los commits ha este repositorio se realizarán a las ramas de cada módulo, en e
 Adicionalmente a estos commits se pueden realizar commits a la rama develop para solucionar errores en la integración continua o para modificar archivos de configuración. En cuanto a los commits a la rama master siguen la misma política que nuestro repositorio.
 Finalmente el formato de cada commit será el que cada módulo vea conveniente, en nuestro caso seguimos exactamente la misma estructura y formato que nuestros commits internos 
 
-## 8. Gestión de la construcción e integración continua
+## 7. Gestión de la construcción e integración continua
 Vamos a usar una aproximación al proceso de integración conocido como “continuous Integration”, adaptado a las necesidades de la asignatura y de los grupos que tenemos, porque consideramos que es la forma más óptima de seguir el proceso de integración
 ya que este método ataca los problemas desde la raíz y no los deja para el final cuando ya son 
 demasiado grandes y difíciles de depurar.
