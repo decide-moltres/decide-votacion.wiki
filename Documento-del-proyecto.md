@@ -1,30 +1,20 @@
-El qqqdocumento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
+# Nombre del proyecto, por ejemplo: Decide-Ganimedes-Visualización
+(usar el nombra del proyecto siguiendo el patrón indicado)
+* grupo 1
+* [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/144): 144
+* Curso escolar: 2019/2020
+* Asignatura: Evolución y gestión de la configuración
+* Milestone en el que se entrega la documentación: M3
+## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+* [Aguza Barragán, José Manuel](https://github.com/Aguza5 )
+* [Castro Cachero, Álvaro Juan](https://github.com/alvcascac)
+* [García Limones, Raúl](https://github.com/raugarlim)
+* [Pérez Barrera, Juan Luis](https://github.com/)
+* [Ripoll Torrejón, Pablo](https://github.com/PabloRT98)
 
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1 o 2, mañana o tarde), curso académico, nombre del proyecto (deliberaciones, almacenamiento,...) e ID de ópera. Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
-
-Debe ser un documento visual en el formato que elija el grupo. Puede ser una presentación, puede ser un vídeo, pueden ser una mezcla de diferentes estilos.
-
-A pesar de ser un documento visual, debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. 
-
-Tenga en cuenta los siguientes comentarios generales: 
-
-* Siempre enumerar las secciones y subsecciones o en su caso use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-* Todas las figuras deben tener una leyenda y deben ser referenciadas y explicadas en el cuerpo del texto del documento.
-* Evitar repetir la misma información en varios sitios. En un informe técnico se debe intentar contar las cosas en un solo sitio salvo el resumen, introducción y conclusiones en donde es frecuente repetir información y, en caso de tener que repetir algo para aclarar la lectura del texto se debe poner una referencia al sitio principal donde se dan detalles del asunto en cuestión. Ejemplo: Como se explica en la Sección X.Y, el entorno de desarrollo que se usa en el proyecto es ZZZZ.
-
-* Debe quedar clara, en cada bloque, la diferencia entre:
-  * el proceso abstracto de gestión definido
-  * la herramienta que da soporte e implementa  dicho proceso y cómo se usa dicha herramienta
-  * la posible descripción de la instalación de dicha herramienta si es que fuera relevante y necesario. En muchos casos podría ser más práctico poner un vídeo y poner un enlace al mismo describiendo estos pasos.
-  * evidencias de que ha seguido el proceso descrito con las herramientas descritas en su propio proyecto 
-  * lecciones aprendidas si las hubiera. En este apartado se pueden poner reflexiones y lecciones aprendidas. Se hizo algo de una forma y se ha visto que, tal vez, hubiera sido mejor hacerlo de otro modo. 
-
-En el proceso abstracto se define la norma de uso del proceso sin especificar nada concreto con respecto a una herramienta determinada (e.g. Git). En la parte de cómo dar soporte a ese proceso con una herramienta determinada se especifican detalles de cómo dar soporte al proceso abstracto con la herramienta. Por último, en las evidencias se deben enlazar a partes del repositorio de su proyecto donde se pueda ver que ha seguido los procesos y herramientas descritos. Recuerde que **Las herramientas son medios que dan soporte a un proceso, no son el proceso**.
-
-* Pensar en todo momento que el documento debería ser comprensible por otros compañeros vuestros que no hayan hecho el 
-trabajo. En muchos los casos esto no suele ser así y el documento suele dar por asumidos muchos conocimientos y  no pone referencias a dónde buscar más información.
+## Enlaces de interés:
+* [repositorio de código](https://github.com/decide-moltres/decide-votacion) 
+* [sistema desplegado](http://decidemoltres-votacion.herokuapp.com/) 
 
 # Apartados del documento 
 
