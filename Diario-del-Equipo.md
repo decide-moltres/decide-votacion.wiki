@@ -22,7 +22,7 @@
 ## Reuniones de cara al M3
 ### ACTA 2019-01:
 *	Asistentes: Todos los miembros del grupo
-*	Fecha: 19 Octubre -> reunión para decidir temas a tratar en el M1
+*	Fecha: 19/10/2019 -> reunión para decidir temas a tratar en el M1
 *	Acuerdos tomados:
 
     o	Acuerdo 2019-01-01: Realizamos los puntos a desarrollar en el acta fundacional
@@ -37,7 +37,7 @@
    
 ### ACTA 2019-02:
 *	Asistentes: Todos los miembros del grupo
-*	Fecha: 12 Diciembre -> realizar el first commit
+*	Fecha: 12/12/2019 -> realizar el first commit
 *	Acuerdos tomados:
 
     o	Acuerdo 2019-02-01: Hablamos con los grupos y decidimos que nos íbamos a empezar a integrar al menos con cabina y con el grupo           de auth, ya que para realizar las primarias necesitábamos que el perfil del usuario tuviera unos atributos concretos.
