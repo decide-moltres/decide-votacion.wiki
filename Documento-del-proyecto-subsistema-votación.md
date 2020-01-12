@@ -596,11 +596,11 @@ El cambio de votación que vamos a proponer es añadir un nuevo tipo de votació
 
 5º El paso siguiente sería elegir la ramas, como en este caso la issue no tienen asociadas una épica, se realizan los commits a develop
 
-6º Una sabemos ya en la rama la cual vamos a desarrollar, realizamos un git pull para asegurarnos que en todo momento disponemos de la ultima versión del proyecto
+6º Una vez sabemos ya en la rama en la cual vamos a desarrollar, realizamos un git pull para asegurarnos que en todo momento disponemos de la ultima versión del proyecto
 
 7º Tras haber realizado el pull, nos disponemos a añadir la funcionalidad, abrimos el proyecto decide en visual Studio, en Open -> Open Folder y elegimos la carpeta wue contiene el proyecto decide. Ya comenzamos a desarrollar la funcionalidad, en concreto deberiamos tocar en el módulo de vonting al models.py y ahí que añadir un nuevo atributo al atributo tipe del modelo de voting.
 
-8º Una vez que tenemos todo listo nos disponemos a probra la aplicación, primero eliminamos la base de datos y creamos una nueva para evitar problemas para ello ejecutamos la siguiente secuencia de comandos.
+8º Una vez que tenemos todo listo nos disponemos a probar la aplicación, primero eliminamos la base de datos y creamos una nueva para evitar problemas para ello ejecutamos la siguiente secuencia de comandos.
 
   sudo su - postgres
   psql -c "drop database decide"
@@ -624,7 +624,7 @@ El cambio de votación que vamos a proponer es añadir un nuevo tipo de votació
  
  17º Pusheamos a la rama develop y ya tenemos nuestros cambios en el repositorio en remoto. Es entonces cuando comienza la build en travis cli que pretende realizar un build para volver que todo esta de acuerdo a lo establecido, a esto se suma que pasamos nuestra tarea del tablero de started a fixed, puesto que la tarea esta ya realizada.
  
- 18º Otro desarrollador comprueba la funcionalida hecha y la pasa a la columna verified
+ 18º Otro desarrollador comprueba la funcionalidad hecha y la pasa a la columna verified
  
  19º Si todo lo anterior ha sido correcto el desarrollador merge de la rama develop a master, asociandole la release correspondiente si fuera necesaria
  
