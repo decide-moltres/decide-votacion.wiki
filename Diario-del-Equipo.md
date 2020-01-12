@@ -12,11 +12,11 @@
 * [Ripoll Torrejón, Pablo](https://github.com/PabloRT98)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 2 + 
-* Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 2 + 
-* Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 5 horas
+* Total de reuniones: 10
+* Total de reuniones presenciales: 1
+* Total de reuniones virtuales: 9 
+* Total de tiempo empleado en reuniones presenciales: 2 horas por miembro
+* Total de tiempo empleado en reuniones virtuales: 27 horas por miembro
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## Reuniones de cara al M3
