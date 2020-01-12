@@ -508,9 +508,8 @@ Para que Codacy dé el visto bueno al código del que haremos el commit, lo hemo
 Por ejemplo, el indicador multiple imports, nos avisaría si tenemos multiples imports en una misma línea; el indicador unreachable, se usa cuando hay algún código detrás de una declaración "return" o "raise", a la que nunca se accederá. Estos entre otros son algunas de las funciones de los indicadores que como hemos comentado nos ayudara a tener un mejor código.
 
 Debido a las limitaciones que hemos encontrado en el historial de codacy, el cual solo nos enseña commits de hasta un día de antigüedad, no podemos realizar el estudio exhaustivo que pensabamos haber hecho. No podremos ver exactamente en que commits hemos conseguido reducir las issues o aumentar el coverage pero al menos podemos realizar una comparativa de las estadísticas y las métricas del proyecto de decide original, y nuestro proyecto final subido a master.
-Comparativa de las estadísticas: 
+
 Cuando empezamos el proyecto teníamos una métrica de 61 issues(debido al código por defecto que tenemos de wadobo), y un certifica de clasificación B.
-61 issues:
 ![](https://i.ibb.co/LRbMm7V/61-issues.png)
 
 
