@@ -4,7 +4,7 @@
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
-## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+## Miembros del equipo
 * [Aguza Barragán, José Manuel](https://github.com/Aguza5 )
 * [Castro Cachero, Álvaro Juan](https://github.com/alvcascac)
 * [García Limones, Raúl](https://github.com/raugarlim)
