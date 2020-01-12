@@ -39,7 +39,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Pérez Barrera, Juan Luis](https://github.com/juanluisperez1) | -- | 13 | 391 | 6 | 8 | Creación API Political Party 
 [Aguza Barragán, Jose Manuel](https://github.com/Aguza5) | -- | 29 | 422 | 5 | 14 | Creación de las Primary Elections 
 [Ripoll Torejón, Pablo](https://github.com/PabloRT98) | -- | 27 | 957 | 6 | 10 | Creación de las Senate Elections 
-[García Limones, Raúl](https://github.com/raugarlim) | -- | 20 | 354 | 5 | 9 | Creación de las Presidenciales Elections y métedo de API de voting 
+[García Limones, Raúl](https://github.com/raugarlim) | -- | 20 | 354 | 5 | 9 | Creación de las Presidenciales Elections y métedo de API de votings per user 
 [Castro Cachero, Álvaro Juan](https://github.com/alvcascac) | -- | 10 | 205 | 4 | 9 | Tipo de votación other, que incluyes repuestas yes/no auto generadas
 **TOTAL** | --  | 99 | 2329 | 26 | 50 | Implementación de las votaciones estipuladas en el pliego, añadiendo también una API para accerder a las votaciones 
 
