@@ -1,5 +1,4 @@
-# Nombre del proyecto, por ejemplo: Decide-Ganimedes-Visualización
-(usar el nombra del proyecto siguiendo el patrón indicado)
+# Decide-Moltres-Votación
 * grupo 1
 * [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/144): 144
 * Curso escolar: 2019/2020
@@ -17,8 +16,6 @@
 * [sistema desplegado](http://decidemoltres-votacion.herokuapp.com/) 
 
 # Apartados del documento 
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
 ## Resumen ejecutivo 
 El objetivo de este proyecto es ampliar la funcionalidad de un proyecto educativo llamado decide, que consiste en una plataforma de voto electrónico. Este proyecto tiene el fin de poder acercar al alumno a trabajar con proyecto que se podrán encontrar en un futuro cercano cuando desempeñe su actividad laboral, así como tratar de enseñar al alumno los métodos básicos de gestión de incidencias y código fuente que se llevan a cabo durante un proyecto software. Para más información acerca del proyecto Decide consulte la siguiente página: https://github.com/decide-moltres/decide
@@ -64,8 +61,6 @@ En este apartado citamos todos los equipos con los que hemos realizado la integr
 * Visualización(https://github.com/decide-moltres/decide-visualizacion): Nos proporcionan los cambios en el repositorio general y nos intregamos con ellos a través de pull request
 
 * Autenticación(https://github.com/decide-moltres/decide-Auth): Les hemos rrealizado unas series de peticiones, que nos han resuleto y nos las han commiteado directametne  anuestro repositorio puesto que eran imprecimdibles para seguir con el desarrollo de nuestro proyecto
-
-
 
 ### Descripción del sistema
 ## Sistema Decide
