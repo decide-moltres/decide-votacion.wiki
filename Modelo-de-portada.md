@@ -14,5 +14,14 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/decide-moltres/decide-votacion) 
-* [sistema desplegado](http://decidemoltres-votacion.herokuapp.com/) 
+* [sistema desplegado, solo módulo votación](http://decidemoltres-votacion.herokuapp.com/)
+
+    * Admin username: admin
+
+    * Admin contraseña: admin1234567890
+* [sistema desplegado decide-moltres](https://egc-decide-moltres.herokuapp.com/)
+
+    * Admin username: decide-moltres
+
+    * Admin contraseña: egc-decide-moltres201920
 
